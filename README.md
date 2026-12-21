@@ -1,4 +1,4 @@
-![Write code for fun!](./san-francisco.svg)
+![Write code for fun!](./san-francisco.svg?v=2)
 
 Member of Technical Staff at [Sphinx](https://sphinxhq.com/)
 
